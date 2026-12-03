@@ -32,16 +32,36 @@ void sum_odds() {
     (void)acc;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int cobalt_thicket();
-extern void gentle_quartz();
-extern void prime_spruce();
+extern "C" void silver_ripple();
+extern "C" void misty_lantern();
 
 int main() {
     integer_power();
     is_even();
     digit_sum();
     sum_odds();
-    gentle_quartz();
-    prime_spruce();
+    least_multiple();
+    max_of_two();
+    silver_ripple();
+    misty_lantern();
     return cobalt_thicket();
 }
